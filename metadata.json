@@ -1,0 +1,6 @@
+{
+  "name": "Siinqee Bank Smart Cash Position",
+  "description": "Enterprise multi-vault cash position, foreign currency desk, fit/mutilated segregation, and teller clearing suite for Siinqee Bank.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

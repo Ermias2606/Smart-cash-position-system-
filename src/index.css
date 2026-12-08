@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@media print {
+  header,
+  aside,
+  .no-print,
+  button,
+  .fixed {
+    display: none !important;
+  }
+  body, main {
+    background: white !important;
+    color: black !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+}
